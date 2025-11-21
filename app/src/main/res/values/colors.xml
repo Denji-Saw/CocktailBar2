@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета -->
+    <color name="primary_color">#b642f5</color>
+    <color name="primary_light">#e9bfff</color>
+    <color name="primary_dark">#632087</color>
+
+    <!-- Текст -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Фоны -->
+    <color name="white">#FFFFFF</color>
+    <color name="background">#FAFAFA</color>
+</resources>
